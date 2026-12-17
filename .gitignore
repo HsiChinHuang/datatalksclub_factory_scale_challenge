@@ -1,0 +1,92 @@
+# ============================================================
+# 1. 環境變數與應用程式本地設定 (保留範例檔)
+# ============================================================
+.env
+.env.*
+!.env.example
+!.env.template
+
+secrets.yaml
+secrets.yml
+secrets.json
+*.local.json
+config.local.*
+appsettings.Development.json
+local.settings.json
+
+# ============================================================
+# 2. 私鑰、憑證與金鑰檔
+# ============================================================
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+*.cer
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+# 雲端與平台憑證
+service-account*.json
+credentials.json
+token.json
+.credentials
+kubeconfig
+*.kubeconfig
+
+# ============================================================
+# 3. 套件管理、CLI 與 IaC 狀態/快取
+# ============================================================
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+
+# 若誤放專案目錄內的本機設定資料夾
+.aws/
+.gcloud/
+.ssh/
+
+# ============================================================
+# 4. 資料庫、Dump 備份與 Log
+# ============================================================
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+*.sql
+*.dump
+*.bak
+
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================================================
+# 5. IDE 與作業系統暫存檔
+# ============================================================
+# VS Code (視團隊需求，可取消註解下方兩行來保留推薦套件)
+.vscode/
+# !.vscode/extensions.json
+
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+
+# Windows / macOS
+Thumbs.db
+desktop.ini
+.DS_Store
