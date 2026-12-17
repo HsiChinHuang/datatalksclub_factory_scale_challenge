@@ -1,0 +1,18 @@
+{
+  "kid": {
+    "id": "k48",
+    "name": "Frank",
+    "age": 12,
+    "wishlist": "a hula hoop",
+    "wish": "Dear Frank, at 12 you are full of wonder. I heard you wished for a hula hoop, and my elves are already busy. Merry Christmas!",
+    "greeting": "Merry Christmas, Frank! Santa heard you wished for a hula hoop.",
+    "prompt": "A magical Christmas storybook illustration, centered composition. The hero object: a hula hoop, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters."
+  },
+  "gifts": [
+    "a hula hoop"
+  ],
+  "wish": "Dear Frank, at 12 you are full of wonder. I heard you wished for a hula hoop, and my elves are already busy. Merry Christmas!",
+  "mood": "warm",
+  "greeting": "Merry Christmas, Frank! Santa heard you wished for a hula hoop.",
+  "image_prompt": "A magical Christmas storybook illustration, centered composition. The hero object: a hula hoop, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters."
+}

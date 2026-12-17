@@ -1,0 +1,18 @@
+{
+  "kid": {
+    "id": "k121",
+    "name": "Xander",
+    "age": 8,
+    "wishlist": "a play tent",
+    "wish": "Dear Xander, at 8 you are full of wonder. I heard you wished for a play tent, and my elves are already busy. Merry Christmas!",
+    "greeting": "Merry Christmas, Xander! Santa heard you wished for a play tent.",
+    "prompt": "A magical Christmas storybook illustration, centered composition. The hero object: a play tent, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters."
+  },
+  "gifts": [
+    "a play tent"
+  ],
+  "wish": "Dear Xander, at 8 you are full of wonder. I heard you wished for a play tent, and my elves are already busy. Merry Christmas!",
+  "mood": "warm",
+  "greeting": "Merry Christmas, Xander! Santa heard you wished for a play tent.",
+  "image_prompt": "A magical Christmas storybook illustration, centered composition. The hero object: a play tent, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters."
+}

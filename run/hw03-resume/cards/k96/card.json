@@ -1,0 +1,18 @@
+{
+  "kid": {
+    "id": "k96",
+    "name": "Henry",
+    "age": 3,
+    "wishlist": "a stack of storybooks",
+    "wish": "Dear Henry, at 3 you are full of wonder. I heard you wished for a stack of storybooks, and my elves are already busy. Merry Christmas!",
+    "greeting": "Merry Christmas, Henry! Santa heard you wished for a stack of storybooks.",
+    "prompt": "A magical Christmas storybook illustration, centered composition. The hero object: a stack of storybooks, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters."
+  },
+  "gifts": [
+    "a stack of storybooks"
+  ],
+  "wish": "Dear Henry, at 3 you are full of wonder. I heard you wished for a stack of storybooks, and my elves are already busy. Merry Christmas!",
+  "mood": "warm",
+  "greeting": "Merry Christmas, Henry! Santa heard you wished for a stack of storybooks.",
+  "image_prompt": "A magical Christmas storybook illustration, centered composition. The hero object: a stack of storybooks, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters."
+}

@@ -1,0 +1,18 @@
+{
+  "kid": {
+    "id": "k175",
+    "name": "Penny",
+    "age": 10,
+    "wishlist": "a glow-in-the-dark star chart",
+    "wish": "Dear Penny, at 10 you are full of wonder. I heard you wished for a glow-in-the-dark star chart, and my elves are already busy. Merry Christmas!",
+    "greeting": "Merry Christmas, Penny! Santa heard you wished for a glow-in-the-dark star chart.",
+    "prompt": "A magical Christmas storybook illustration, centered composition. The hero object: a glow-in-the-dark star chart, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters."
+  },
+  "gifts": [
+    "a glow-in-the-dark star chart"
+  ],
+  "wish": "Dear Penny, at 10 you are full of wonder. I heard you wished for a glow-in-the-dark star chart, and my elves are already busy. Merry Christmas!",
+  "mood": "warm",
+  "greeting": "Merry Christmas, Penny! Santa heard you wished for a glow-in-the-dark star chart.",
+  "image_prompt": "A magical Christmas storybook illustration, centered composition. The hero object: a glow-in-the-dark star chart, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters."
+}

@@ -1,0 +1,18 @@
+{
+  "kid": {
+    "id": "k69",
+    "name": "Peter",
+    "age": 11,
+    "wishlist": "a box of building bricks",
+    "wish": "Dear Peter, at 11 you are full of wonder. I heard you wished for a box of building bricks, and my elves are already busy. Merry Christmas!",
+    "greeting": "Merry Christmas, Peter! Santa heard you wished for a box of building bricks.",
+    "prompt": "A magical Christmas storybook illustration, centered composition. The hero object: a box of building bricks, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters."
+  },
+  "gifts": [
+    "a box of building bricks"
+  ],
+  "wish": "Dear Peter, at 11 you are full of wonder. I heard you wished for a box of building bricks, and my elves are already busy. Merry Christmas!",
+  "mood": "warm",
+  "greeting": "Merry Christmas, Peter! Santa heard you wished for a box of building bricks.",
+  "image_prompt": "A magical Christmas storybook illustration, centered composition. The hero object: a box of building bricks, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters."
+}

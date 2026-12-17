@@ -1,0 +1,18 @@
+{
+  "kid": {
+    "id": "k165",
+    "name": "Vera",
+    "age": 7,
+    "wishlist": "a pair of riding boots",
+    "wish": "Dear Vera, at 7 you are full of wonder. I heard you wished for a pair of riding boots, and my elves are already busy. Merry Christmas!",
+    "greeting": "Merry Christmas, Vera! Santa heard you wished for a pair of riding boots.",
+    "prompt": "A magical Christmas storybook illustration, centered composition. The hero object: a pair of riding boots, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters."
+  },
+  "gifts": [
+    "a pair of riding boots"
+  ],
+  "wish": "Dear Vera, at 7 you are full of wonder. I heard you wished for a pair of riding boots, and my elves are already busy. Merry Christmas!",
+  "mood": "warm",
+  "greeting": "Merry Christmas, Vera! Santa heard you wished for a pair of riding boots.",
+  "image_prompt": "A magical Christmas storybook illustration, centered composition. The hero object: a pair of riding boots, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters."
+}

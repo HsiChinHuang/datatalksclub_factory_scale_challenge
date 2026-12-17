@@ -1,0 +1,18 @@
+{
+  "kid": {
+    "id": "k187",
+    "name": "Zara",
+    "age": 9,
+    "wishlist": "a jewelry making kit",
+    "wish": "Dear Zara, at 9 you are full of wonder. I heard you wished for a jewelry making kit, and my elves are already busy. Merry Christmas!",
+    "greeting": "Merry Christmas, Zara! Santa heard you wished for a jewelry making kit.",
+    "prompt": "A magical Christmas storybook illustration, centered composition. The hero object: a jewelry making kit, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters."
+  },
+  "gifts": [
+    "a jewelry making kit"
+  ],
+  "wish": "Dear Zara, at 9 you are full of wonder. I heard you wished for a jewelry making kit, and my elves are already busy. Merry Christmas!",
+  "mood": "warm",
+  "greeting": "Merry Christmas, Zara! Santa heard you wished for a jewelry making kit.",
+  "image_prompt": "A magical Christmas storybook illustration, centered composition. The hero object: a jewelry making kit, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters."
+}

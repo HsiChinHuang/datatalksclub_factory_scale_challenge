@@ -1,0 +1,18 @@
+{
+  "kid": {
+    "id": "k144",
+    "name": "Caleb",
+    "age": 9,
+    "wishlist": "a pair of binoculars",
+    "wish": "Dear Caleb, at 9 you are full of wonder. I heard you wished for a pair of binoculars, and my elves are already busy. Merry Christmas!",
+    "greeting": "Merry Christmas, Caleb! Santa heard you wished for a pair of binoculars.",
+    "prompt": "A magical Christmas storybook illustration, centered composition. The hero object: a pair of binoculars, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters."
+  },
+  "gifts": [
+    "a pair of binoculars"
+  ],
+  "wish": "Dear Caleb, at 9 you are full of wonder. I heard you wished for a pair of binoculars, and my elves are already busy. Merry Christmas!",
+  "mood": "warm",
+  "greeting": "Merry Christmas, Caleb! Santa heard you wished for a pair of binoculars.",
+  "image_prompt": "A magical Christmas storybook illustration, centered composition. The hero object: a pair of binoculars, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters."
+}

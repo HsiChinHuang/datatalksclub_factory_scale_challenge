@@ -1,0 +1,18 @@
+{
+  "kid": {
+    "id": "k14",
+    "name": "Astrid",
+    "age": 6,
+    "wishlist": "a dollhouse",
+    "wish": "Dear Astrid, at 6 you are full of wonder. I heard you wished for a dollhouse, and my elves are already busy. Merry Christmas!",
+    "greeting": "Merry Christmas, Astrid! Santa heard you wished for a dollhouse.",
+    "prompt": "A magical Christmas storybook illustration, centered composition. The hero object: a dollhouse, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters."
+  },
+  "gifts": [
+    "a dollhouse"
+  ],
+  "wish": "Dear Astrid, at 6 you are full of wonder. I heard you wished for a dollhouse, and my elves are already busy. Merry Christmas!",
+  "mood": "warm",
+  "greeting": "Merry Christmas, Astrid! Santa heard you wished for a dollhouse.",
+  "image_prompt": "A magical Christmas storybook illustration, centered composition. The hero object: a dollhouse, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters."
+}

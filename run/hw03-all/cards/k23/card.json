@@ -1,0 +1,18 @@
+{
+  "kid": {
+    "id": "k23",
+    "name": "Arvid",
+    "age": 8,
+    "wishlist": "a flashlight",
+    "wish": "Dear Arvid, at 8 you are full of wonder. I heard you wished for a flashlight, and my elves are already busy. Merry Christmas!",
+    "greeting": "Merry Christmas, Arvid! Santa heard you wished for a flashlight.",
+    "prompt": "A magical Christmas storybook illustration, centered composition. The hero object: a flashlight, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters."
+  },
+  "gifts": [
+    "a flashlight"
+  ],
+  "wish": "Dear Arvid, at 8 you are full of wonder. I heard you wished for a flashlight, and my elves are already busy. Merry Christmas!",
+  "mood": "warm",
+  "greeting": "Merry Christmas, Arvid! Santa heard you wished for a flashlight.",
+  "image_prompt": "A magical Christmas storybook illustration, centered composition. The hero object: a flashlight, glowing softly, placed on snow under a starry night sky. Around it: a small decorated Christmas tree, wrapped presents, twinkling lights, gentle falling snow. Warm, vibrant colors, whimsical children's-book art style. No people, no faces, no text, no letters, no signatures, no logos, no brand names, no characters."
+}
